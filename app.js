@@ -577,7 +577,7 @@
      7. CAREER TIMELINE (DRAW-SVG + SCROLL PROGRESS + FLIP FILTERING)
      ------------------------------------------------------------------------ */
   function initJourneyTimelineAndFlip() {
-    // Global top progress bar
+    // Global top progress bar + agricultural photography 3D parallax crossfade
     if (typeof ScrollTrigger !== "undefined") {
       gsap.to("#scroll-progress-bar", {
         width: "100%",
@@ -589,6 +589,36 @@
           scrub: 0.2
         }
       });
+
+      gsap.to("#agri-photo-hero", {
+        yPercent: -10,
+        scale: 1.08,
+        opacity: 0.12,
+        ease: "none",
+        scrollTrigger: {
+          trigger: document.body,
+          start: "top top",
+          end: "55% top",
+          scrub: 0.5
+        }
+      });
+
+      gsap.fromTo(
+        "#agri-photo-crops",
+        { opacity: 0, yPercent: 6, scale: 1.12 },
+        {
+          opacity: 0.44,
+          yPercent: -6,
+          scale: 1.04,
+          ease: "none",
+          scrollTrigger: {
+            trigger: "#journey",
+            start: "top bottom",
+            end: "bottom top",
+            scrub: 0.6
+          }
+        }
+      );
 
       // Timeline spine draw + glowing beacon sync
       if (typeof DrawSVGPlugin !== "undefined") {
