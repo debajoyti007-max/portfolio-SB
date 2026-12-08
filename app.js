@@ -407,7 +407,7 @@
         "#preloader-tag",
         {
           scrambleText: {
-            text: "SUBHENDU SEKHAR BARMAN • READY",
+            text: "SENIOR SALES OFFICER • 1995 – PRESENT",
             chars: "upperCase",
             speed: 0.6
           },
